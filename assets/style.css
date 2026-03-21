@@ -1,0 +1,161 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* FUNDO */
+body {
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    border: 2px solid #BC002D;
+    margin: 20px;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+}
+
+header h1 {
+    color: #BC002D;
+    font-size: 32px;
+}
+
+header img {
+    width: 80px;
+    border: 1px solid black;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+
+/* MENU */
+.menu {
+    width: 220px;
+    border: 2px solid #BC002D;
+    background-color: white;
+}
+
+.menu h2 {
+    background-color: #BC002D;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* BOTÕES DO MENU */
+.menu ul {
+    list-style: none;
+    padding: 10px;
+}
+
+.menu li {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #fff;
+    border: 2px solid #BC002D;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu li:hover {
+    background-color: #BC002D;
+    color: white;
+}
+
+.pesquisa {
+    display: flex;
+    padding: 5px;
+}
+
+.pesquisa input {
+    flex: 1;
+    height: 40px;
+    padding: 0 10px;
+    border: 2px solid #BC002D;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.pesquisa button {
+    height: 40px;
+    width: 45px;
+    border: 2px solid #BC002D;
+    border-left: none;
+    background-color: #BC002D;
+    color: white;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
+
+/* CONTEÚDO */
+main {
+    flex: 1;
+}
+
+/* BANNER */
+.banner {
+    border: 2px solid #BC002D;
+    margin-bottom: 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.banner p {
+    background-color: #BC002D;
+    color: white;
+    padding: 10px;
+    font-style: italic;
+}
+
+/* CAIXAS */
+.box {
+    border: 2px solid #BC002D;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+/* TÍTULO DAS CAIXAS */
+.box h2 {
+    background-color: #BC002D;
+    color: white;
+    padding: 10px;
+}
+
+/* TEXTO */
+.box p {
+    padding: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* RODAPÉ */
+footer {
+    border: 2px solid #BC002D;
+    margin: 20px;
+    text-align: center;
+    padding: 15px;
+    background-color: white;
+}
+
+footer p {
+    color: #BC002D;
+    font-weight: bold;
+}
